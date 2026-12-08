@@ -1,5 +1,5 @@
 /* Vigneshwaran · Noxbyte portfolio */
-/* Fonts: Sora (headings), Manrope (text), Instrument Serif (accents) from Google Fonts, linked in index.html. */
+/* Fonts: Bricolage Grotesque (headings), Plus Jakarta Sans (text), Instrument Serif (accents) from Google Fonts, linked in index.html. */
 
 :root {
   --bg: #070a13;
@@ -22,13 +22,13 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: radial-gradient(1200px 700px at 85% -10%, rgba(139, 92, 246, 0.16), transparent 60%), radial-gradient(900px 600px at -10% 40%, rgba(34, 211, 238, 0.07), transparent 60%), var(--bg); background-attachment: fixed; color: var(--text);
-  font: 400 15.5px/1.65 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font: 400 15.5px/1.65 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   -webkit-font-smoothing: antialiased; overflow-x: hidden;
 }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 ::selection { background: var(--accent); color: #fff; }
-h1, h2, h3, .h2, .hero__name, .contact__big, .marquee__track, .scard__num, .brand { font-family: 'Sora', 'Manrope', system-ui, sans-serif; }
+h1, h2, h3, .h2, .hero__name, .contact__big, .marquee__track, .scard__num, .brand { font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', system-ui, sans-serif; }
 :focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; border-radius: 6px; }
 
 .serif { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: 0; }
