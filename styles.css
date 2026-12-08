@@ -232,13 +232,12 @@ h1, h2, h3, .h2, .hero__name, .contact__big, .marquee__track, .scard__num, .bran
 .contact { text-align: left; }
 .contact__big { margin: 0 0 clamp(40px, 6vw, 70px); font-size: clamp(40px, 7.4vw, 110px); line-height: 0.98; letter-spacing: -0.05em; font-weight: 800; }
 .contact__big .serif { color: var(--accent); }
-.contact__grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.contact__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .ccard { display: grid; gap: 8px; padding: 26px 24px; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; background: var(--bg-2); transition: background 0.35s, border-color 0.35s, color 0.35s; }
 .ccard:hover { background: var(--text); color: var(--bg); border-color: var(--text); }
 .ccard__k { font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.65; }
 .ccard__v { font-size: clamp(14px, 1.1vw, 16px); font-weight: 600; overflow-wrap: anywhere; }
 
-@media (max-width: 1100px) { .contact__grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 760px) { .contact__grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .contact__grid { grid-template-columns: 1fr; } }
 
@@ -316,3 +315,4 @@ h1, h2, h3, .h2, .hero__name, .contact__big, .marquee__track, .scard__num, .bran
 .chips__label { margin: 34px 0 14px; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted, #a39e98); }
 .chips--ai li { border-color: rgba(139,92,246,0.5); background: linear-gradient(120deg, rgba(139,92,246,0.14), rgba(34,211,238,0.1)); color: #c9d4ff; }
 @media print { .chips__label { color: #555; } .chips--ai li { color: #5b21b6; background: #f3efff; -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+.pcard__body .tags + .link { display: inline-block; margin-top: 16px; }
